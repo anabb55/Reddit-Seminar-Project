@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project data (large, sensitive Reddit data; never commit)
+data/
+*.duckdb
+*.duckdb.wal
+
+# Claude Code instructions (personal, not part of the project)
+CLAUDE.md
+.claude/
